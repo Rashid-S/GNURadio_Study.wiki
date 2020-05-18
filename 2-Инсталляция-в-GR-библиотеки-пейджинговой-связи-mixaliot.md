@@ -1,5 +1,15 @@
 ## 2.1 
 
+
+
+``
+
+`unzip gr-mixalot-master.zip`
+
+`cd gr-mixalot-master/`
+
+`mkdir build && cd build`
+
 `cmake ../`
 
 `make -j3`
