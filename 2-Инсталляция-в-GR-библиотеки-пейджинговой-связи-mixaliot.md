@@ -5,8 +5,7 @@
 ``
 
 `cd ~`  
-`sudo cd gr-mixalot-master`
-
+`sudo cd gr-mixalot-master`  
 `wget https://github.com/unsynchronized/gr-mixalot.git`
 
 ` cd Downloads/`
@@ -27,6 +26,7 @@
 
 `sudo vim .profile`
 
-добавляем строку `export PYTHONPATH=/usr/local/lib/python2.7/dist-packages/mixalot`
-
-`sudo ldconfig`
+добавляем строку `export PYTHONPATH=/usr/local/lib/python2.7/dist-packages/mixalot`  
+Далее  
+`sudo ldconfig`  
+`sudo reboot`
