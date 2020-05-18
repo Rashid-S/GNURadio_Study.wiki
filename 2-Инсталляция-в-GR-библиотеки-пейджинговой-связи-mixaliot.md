@@ -2,6 +2,14 @@
 
 
 
+``
+
+`cd ~`
+
+`sudo cd gr-mixalot-master`
+
+`wget https://github.com/unsynchronized/gr-mixalot.git`
+
 ` cd Downloads/`
 
 `unzip gr-mixalot-master.zip`
