@@ -4,9 +4,7 @@
 
 ``
 
-`cd ~`
-
-`sudo cd gr-mixalot-master`
+`cd ~`  `sudo cd gr-mixalot-master`
 
 `wget https://github.com/unsynchronized/gr-mixalot.git`
 
