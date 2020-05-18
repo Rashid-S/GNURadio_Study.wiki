@@ -16,7 +16,8 @@
 `sudo make install`  
 `cd ~`  
 `sudo vim .profile`  
-и добавляем строку в файл `.profile` следующую строку `export PYTHONPATH=/usr/local/lib/python2.7/dist-packages/mixalot`  
+и добавляем в файл `.profile` следующую строку  
+`export PYTHONPATH=/usr/local/lib/python2.7/dist-packages/mixalot`  
 Далее  
 `sudo ldconfig`  
 `sudo reboot`
