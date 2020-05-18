@@ -5,3 +5,5 @@
 `sudo vim .profile`
 
 `sudo ldconfig`
+
+[Обычная ссылка в строке](https://www.google.com)
