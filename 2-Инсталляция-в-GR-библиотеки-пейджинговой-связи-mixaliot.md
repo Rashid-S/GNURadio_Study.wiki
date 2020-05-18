@@ -1,8 +1,7 @@
 ## 2.1 
 
-`cmake ../`
-
-`make -j3`
+`cmake ../
+make -j3`
 
 `sudo make install`
 
