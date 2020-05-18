@@ -6,27 +6,17 @@
 
 `cd ~`  
 `sudo cd gr-mixalot-master`  
-`wget https://github.com/unsynchronized/gr-mixalot.git`
-
-` cd Downloads/`
-
-`unzip gr-mixalot-master.zip`
-
-`cd gr-mixalot-master/`
-
-`mkdir build && cd build`
-
-`cmake ../`
-
-`make -j3`
-
-`sudo make install`
-
-`cd ~`
-
-`sudo vim .profile`
-
-добавляем строку `export PYTHONPATH=/usr/local/lib/python2.7/dist-packages/mixalot`  
+`wget https://github.com/unsynchronized/gr-mixalot.git`  
+`cd Downloads/`  
+`unzip gr-mixalot-master.zip`  
+`cd gr-mixalot-master/`  
+`mkdir build && cd build`  
+`cmake ../`  
+`make -j3`  
+`sudo make install`  
+`cd ~`  
+`sudo vim .profile`  
+и добавляем строку в файл `.profile` следующую строку `export PYTHONPATH=/usr/local/lib/python2.7/dist-packages/mixalot`  
 Далее  
 `sudo ldconfig`  
 `sudo reboot`
