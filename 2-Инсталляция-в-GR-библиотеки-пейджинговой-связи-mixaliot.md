@@ -2,7 +2,7 @@
 
 
 
-``
+` cd Downloads/`
 
 `unzip gr-mixalot-master.zip`
 
