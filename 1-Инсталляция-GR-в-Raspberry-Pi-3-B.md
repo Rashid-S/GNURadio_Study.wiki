@@ -3,4 +3,5 @@
 ## 1.2
 
 `sudo vim .profile`
+
 `sudo ldconfig`
