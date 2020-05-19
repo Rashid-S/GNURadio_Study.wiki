@@ -20,4 +20,23 @@
 `cd gr-osmosdr/`  
 `mkdir build && cd build`  
 ``
+## 1.5. Инсталляция модуля протокола пейджинговой связи POCSAG  
+`cd ~`  
+`cd Downloads/`  
+Скачать по ссылке https://github.com/unsynchronized/gr-mixalot в zip-формате дистрибутив.  
+Далее:
+`cd gr-mixalot-master/`  
+`mkdir build && cd build`  
+`cmake ../`  
+`make -j3`  
+`make install`  
+`sudo make install`  
+
+
+
+
+
+
+
+
 
