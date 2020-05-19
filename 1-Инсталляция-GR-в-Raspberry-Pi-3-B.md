@@ -24,7 +24,8 @@
 `cd ~`  
 `cd Downloads/`  
 Скачать по ссылке https://github.com/unsynchronized/gr-mixalot в zip-формате дистрибутив.  
-Далее:
+Далее:  
+`unzip gr-mixalot-master.zip`    
 `cd gr-mixalot-master/`  
 `mkdir build && cd build`  
 `cmake ../`  
