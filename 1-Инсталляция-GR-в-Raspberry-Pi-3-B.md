@@ -11,6 +11,10 @@
 Инсталлировать GR  
 `sudo apt-get install gnuradio gnuradio-dev`  
 ## 1.4. Инсталляция gr-osmosdr  
+`cd ~`  
 Обновить (установить) некоторые зависимости:  
-`sudo apt-get install libitpp-dev gr-osmosdr libosmosdr-dev librtlsdr-dev libmirisdr-dev libhackrf-dev libairspy-dev libbladerf-dev libfreesrp-dev`
+`sudo apt-get install libitpp-dev gr-osmosdr libosmosdr-dev librtlsdr-dev libmirisdr-dev libhackrf-dev libairspy-dev libbladerf-dev libfreesrp-dev`  
+Клонировать репозиторий:  
+`git clone git://git.osmocom.org/gr-osmosdr`  
+
 
