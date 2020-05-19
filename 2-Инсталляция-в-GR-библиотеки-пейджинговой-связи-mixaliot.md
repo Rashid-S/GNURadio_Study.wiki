@@ -3,7 +3,7 @@
 
 
 ``
-## 2.2  
+## 2.2 Инсталляция в GR библиотеки пейджинговой связи mixaliot   
 `cd ~`  
 `sudo cd gr-mixalot-master`  
 `wget https://github.com/unsynchronized/gr-mixalot.git`  
