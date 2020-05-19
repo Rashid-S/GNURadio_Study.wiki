@@ -4,4 +4,5 @@
 Обновить (установить) некоторые зависимости  
 `sudo apt update --allow-releaseinfo-change`  
 `sudo apt upgrade`  
-`sudo apt install git cmake g++ libboost-all-dev libgmp-dev swig python3-numpy python3-mako python3-sphinx python3-lxml doxygen libfftw3-dev libsdl1.2-dev libgsl-dev libqwt-qt5-dev libqt5opengl5-dev python3-pyqt5 liblog4cpp5-dev libzmq3-dev python3-yaml python3-click python3-click-plugins python3-zmq python3-scipy libpthread-stubs0-dev`
+`sudo apt install git cmake g++ libboost-all-dev libgmp-dev swig pkg-config python3-numpy python-numpy python3-mako python-mako python3-sphinx python-sphinx python3-lxml python-lxml doxygen libfftw3-dev libsdl1.2-dev libgsl-dev libqwt-qt5-dev libqt5opengl5-dev python3-pyqt5 liblog4cpp5-dev libcppunit-dev liborc-0.4-dev libzmq3-dev python3-yaml python-yaml python3-click python-click python3-click-plugins python-click-plugins python3-zmq python-zmq python3-scipy python-scipy libpthread-stubs0-dev libusb-1.0-0-dev libuhd-dev libcodec2-dev libthrift-dev python3-cheetah python-cheetah libcomedi-dev`
+
