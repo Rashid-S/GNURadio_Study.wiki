@@ -8,6 +8,8 @@
 ## 1.3.  
 Рекомендуется сделать постоянным файл подкачки добавив строку в /etc/fstab  
 `/swapfile  none  swap  sw  0  0`  
+Инсталлировать GR  
+`sudo apt-get install gnuradio gnuradio-dev`  
 ## 1.4. Инсталляция gr-osmosdr  
 Обновить (установить) некоторые зависимости:  
 `sudo apt-get install libitpp-dev gr-osmosdr libosmosdr-dev librtlsdr-dev libmirisdr-dev libhackrf-dev libairspy-dev libbladerf-dev libfreesrp-dev`
