@@ -31,6 +31,8 @@
 `make -j3`  
 `make install`  
 `sudo make install`  
+`cd ~`  
+В файле .profile пропишем ``
 
 
 
