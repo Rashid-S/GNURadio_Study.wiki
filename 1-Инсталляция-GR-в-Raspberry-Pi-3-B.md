@@ -16,5 +16,8 @@
 `sudo apt-get install libitpp-dev gr-osmosdr libosmosdr-dev librtlsdr-dev libmirisdr-dev libhackrf-dev libairspy-dev libbladerf-dev libfreesrp-dev`  
 Клонировать репозиторий:  
 `git clone git://git.osmocom.org/gr-osmosdr`  
-
+Далее последовательно:
+`cd gr-osmosdr/`  
+`mkdir build && cd build`  
+``
 
